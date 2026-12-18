@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en-SG">
+<head>
+ <meta charset="utf-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1">
+ <meta name="theme-color" content="#FFF4C9">
+ <title>Menu &amp; prices · SP Tea Shop</title>
+ <meta name="description" content="Compare Regular and Large prices for 12 drinks, browse five toppings and choose your sugar and ice.">
+ <meta property="og:title" content="SP Tea Shop · Menu &amp; prices">
+ <meta property="og:description" content="Compare Regular and Large prices for 12 drinks, browse five toppings and choose your sugar and ice.">
+ <meta property="og:image" content="assets/menu-card.jpg">
+ <meta property="og:image:alt" content="Two smiling bubble tea cups">
+ 
+ <link rel="icon" href="assets/art/logo.svg" type="image/svg+xml">
+ <link rel="preload" href="assets/fonts/Nunito_700Bold.ttf" as="font" type="font/ttf" crossorigin>
+ <link rel="stylesheet" href="assets/shop.css">
+ <script defer src="assets/catalog.js"></script>
+ <script defer src="assets/store.js"></script>
+ <script defer src="assets/shop.js"></script>
+ <noscript><style>@media(max-width:780px){#toggle{display:none}.bar{flex-wrap:wrap;height:auto}#nav{display:flex;position:static;width:100%;flex-direction:row;justify-content:space-between;order:5;font-size:14px;padding:0 0 7px;gap:3px}}</style></noscript>
+</head>
+<body data-page="menu">
+<a href="#main" class="skip">Skip to content</a>
+  <header>
+   <div class="wrap bar">
+    <a href="index.html" class="brand"><img class="" src="assets/art/logo.svg" alt="" width="150" height="150"><span>SP Tea Shop</span></a>
+    <nav id="nav" aria-label="Main"><a href="index.html">Home</a><a href="menu.html" aria-current="page">Menu</a><a href="visit.html">Visit & FAQ</a><a href="orders.html">My orders</a></nav>
+    <a class="cart-link" href="cart.html"><svg class="icon i-bag" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h16l1 13H3L4 8ZM8 9V6a4 4 0 0 1 8 0v3"/></svg><span class="cart-name">Cart</span><span class="counter" data-count>0</span></a>
+    <button type="button" id="toggle" aria-label="Open navigation" aria-controls="nav" aria-expanded="false"><svg class="icon i-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5h18M3 12h18M3 19h18"/></svg><svg class="icon i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5l14 14m0-14L5 19"/></svg></button>
+   </div>
+   <div class="notice">Fictional shop <b>·</b> Demo orders only</div>
+  </header>
+<noscript><p class="wrap warning">Enable JavaScript to check availability, place orders and use local storage.</p></noscript>
+<div role="alert" id="error" class="wrap warning" hidden></div>
+<main id="main" tabindex="-1"><div class="wrap page menu-page">
+ <h1>Our menu <svg class="sparkle" aria-hidden="true" viewBox="0 0 48 48"><path d="M23 4Q26 2 28 9L31 17 42 20Q49 22 41 26L32 30 30 40Q29 48 24 40L18 32 7 33Q1 33 6 26L13 18 10 8Q9 1 16 6L22 10Z" fill="#FFDB61" stroke="#58104F" stroke-width="3.5" stroke-linejoin="round"/></svg></h1>
+ <p class="intro">Two sizes, twelve drinks. Go Large for an extra S$0.80 per cup.</p>
+ <nav class="jump" aria-label="Menu sections"><a href="#milk-tea">Milk tea</a><a href="#brewed-tea">Brewed tea</a><a href="#fruit-tea">Fruit tea</a><a href="#toppings">Toppings</a></nav><section class="menu-section" id="milk-tea"><h2>Milk tea</h2><div class="products"><article class="product t-milk-tea " data-drink="milk-tea">
+ <a class="product-link" href="drink.html?id=milk-tea">
+ <div class="product-art"><img class="" src="assets/art/milk-tea.svg" alt="" width="150" height="150"></div>
+ <div class="product-info">
+  <h3>Milk Tea</h3>
+  <p>Bold black tea with a smooth, milky finish.</p>
+  <div class="prices"><span>Regular <strong>S$3.00</strong></span><span>Large <strong>S$3.80</strong></span></div>
+  <div class="bottom"><span class="stock" data-stock="milk-tea" data-nosnippet></span><span class="go" aria-hidden="true"><svg class="icon i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></span></div>
+ </div>
+ </a>
+ </article><article class="product t-oolong-milk-tea " data-drink="oolong-milk-tea">
+ <a class="product-link" href="drink.html?id=oolong-milk-tea">
+ <div class="product-art"><img class="" src="assets/art/oolong-milk-tea.svg" alt="" width="150" height="150"></div>
+ <div class="product-info">
+  <h3>Oolong Milk Tea</h3>
+  <p>Roasted oolong softened with milk.</p>
+  <div class="prices"><span>Regular <strong>S$3.50</strong></span><span>Large <strong>S$4.30</strong></span></div>
+  <div class="bottom"><span class="stock" data-stock="oolong-milk-tea" data-nosnippet></span><span class="go" aria-hidden="true"><svg class="icon i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></span></div>
+ </div>
+ </a>
+ </article><article class="product t-taro-milk-tea " data-drink="taro-milk-tea">
+ <a class="product-link" href="drink.html?id=taro-milk-tea">
+ <div class="product-art"><img class="" src="assets/art/taro-milk-tea.svg" alt="" width="150" height="150"></div>
+ <div class="product-info">
+  <h3>Taro Milk Tea</h3>
+  <p>Sweet, nutty taro blended with milk tea.</p>
+  <div class="prices"><span>Regular <strong>S$3.90</strong></span><span>Large <strong>S$4.70</strong></span></div>
+  <div class="bottom"><span class="stock" data-stock="taro-milk-tea" data-nosnippet></span><span class="go" aria-hidden="true"><svg class="icon i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></span></div>
+ </div>
+ </a>
+ </article><article class="product t-brown-sugar-milk-tea " data-drink="brown-sugar-milk-tea">
+ <a class="product-link" href="drink.html?id=brown-sugar-milk-tea">
+ <div class="product-art"><img class="" src="assets/art/brown-sugar-milk-tea.svg" alt="" width="150" height="150"></div>
+ <div class="product-info">
+  <h3>Brown Sugar Milk Tea</h3>
+  <p>Rich milk tea with caramel-like brown sugar.</p>
+  <div class="prices"><span>Regular <strong>S$4.20</strong></span><span>Large <strong>S$5.00</strong></span></div>
+  <div class="bottom"><span class="stock" data-stock="brown-sugar-milk-tea" data-nosnippet></span><span class="go" aria-hidden="true"><svg class="icon i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></span></div>
+ </div>
+ </a>
+ </article></div></section><section class="menu-section" id="brewed-tea"><h2>Brewed tea</h2><div class="products"><article class="product t-green-tea " data-drink="green-tea">
+ <a class="product-link" href="drink.html?id=green-tea">
+ <div class="product-art"><img class="" src="assets/art/green-tea.svg" alt="" width="150" height="150"></div>
+ <div class="product-info">
+  <h3>Green Tea</h3>
+  <p>A light, grassy brew with a clean finish.</p>
+  <div class="prices"><span>Regular <strong>S$2.50</strong></span><span>Large <strong>S$3.30</strong></span></div>
+  <div class="bottom"><span class="stock" data-stock="green-tea" data-nosnippet></span><span class="go" aria-hidden="true"><svg class="icon i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></span></div>
+ </div>
+ </a>
+ </article><article class="product t-black-tea " data-drink="black-tea">
+ <a class="product-link" href="drink.html?id=black-tea">
+ <div class="product-art"><img class="" src="assets/art/black-tea.svg" alt="" width="150" height="150"></div>
+ <div class="product-info">
+  <h3>Black Tea</h3>
+  <p>A full-bodied brew with a malty edge.</p>
+  <div class="prices"><span>Regular <strong>S$2.50</strong></span><span>Large <strong>S$3.30</strong></span></div>
+  <div class="bottom"><span class="stock" data-stock="black-tea" data-nosnippet></span><span class="go" aria-hidden="true"><svg class="icon i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></span></div>
+ </div>
+ </a>
+ </article><article class="product t-oolong-tea " data-drink="oolong-tea">
+ <a class="product-link" href="drink.html?id=oolong-tea">
+ <div class="product-art"><img class="" src="assets/art/oolong-tea.svg" alt="" width="150" height="150"></div>
+ <div class="product-info">
+  <h3>Oolong Tea</h3>
+  <p>Fragrant leaves with a warm, toasty finish.</p>
+  <div class="prices"><span>Regular <strong>S$2.80</strong></span><span>Large <strong>S$3.60</strong></span></div>
+  <div class="bottom"><span class="stock" data-stock="oolong-tea" data-nosnippet></span><span class="go" aria-hidden="true"><svg class="icon i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></span></div>
+ </div>
+ </a>
+ </article><article class="product t-jasmine-tea " data-drink="jasmine-tea">
+ <a class="product-link" href="drink.html?id=jasmine-tea">
+ <div class="product-art"><img class="" src="assets/art/jasmine-tea.svg" alt="" width="150" height="150"></div>
+ <div class="product-info">
+  <h3>Jasmine Tea</h3>
+  <p>Delicate jasmine blossoms and a floral aroma.</p>
+  <div class="prices"><span>Regular <strong>S$2.80</strong></span><span>Large <strong>S$3.60</strong></span></div>
+  <div class="bottom"><span class="stock" data-stock="jasmine-tea" data-nosnippet></span><span class="go" aria-hidden="true"><svg class="icon i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></span></div>
+ </div>
+ </a>
+ </article></div></section><section class="menu-section" id="fruit-tea"><h2>Fruit tea</h2><div class="products"><article class="product t-peach-green-tea " data-drink="peach-green-tea">
+ <a class="product-link" href="drink.html?id=peach-green-tea">
+ <div class="product-art"><img class="" src="assets/art/peach-green-tea.svg" alt="" width="150" height="150"></div>
+ <div class="product-info">
+  <h3>Peach Green Tea</h3>
+  <p>Juicy peach with a refreshing green tea base.</p>
+  <div class="prices"><span>Regular <strong>S$3.50</strong></span><span>Large <strong>S$4.30</strong></span></div>
+  <div class="bottom"><span class="stock" data-stock="peach-green-tea" data-nosnippet></span><span class="go" aria-hidden="true"><svg class="icon i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></span></div>
+ </div>
+ </a>
+ </article><article class="product t-peach-oolong-tea " data-drink="peach-oolong-tea">
+ <a class="product-link" href="drink.html?id=peach-oolong-tea">
+ <div class="product-art"><img class="" src="assets/art/peach-oolong-tea.svg" alt="" width="150" height="150"></div>
+ <div class="product-info">
+  <h3>Peach Oolong Tea</h3>
+  <p>Sweet peach balanced by roasted oolong.</p>
+  <div class="prices"><span>Regular <strong>S$3.80</strong></span><span>Large <strong>S$4.60</strong></span></div>
+  <div class="bottom"><span class="stock" data-stock="peach-oolong-tea" data-nosnippet></span><span class="go" aria-hidden="true"><svg class="icon i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></span></div>
+ </div>
+ </a>
+ </article><article class="product t-lemon-black-tea " data-drink="lemon-black-tea">
+ <a class="product-link" href="drink.html?id=lemon-black-tea">
+ <div class="product-art"><img class="" src="assets/art/lemon-black-tea.svg" alt="" width="150" height="150"></div>
+ <div class="product-info">
+  <h3>Lemon Black Tea</h3>
+  <p>Tart lemon with a brisk black tea finish.</p>
+  <div class="prices"><span>Regular <strong>S$3.20</strong></span><span>Large <strong>S$4.00</strong></span></div>
+  <div class="bottom"><span class="stock" data-stock="lemon-black-tea" data-nosnippet></span><span class="go" aria-hidden="true"><svg class="icon i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></span></div>
+ </div>
+ </a>
+ </article><article class="product t-lychee-green-tea " data-drink="lychee-green-tea">
+ <a class="product-link" href="drink.html?id=lychee-green-tea">
+ <div class="product-art"><img class="" src="assets/art/lychee-green-tea.svg" alt="" width="150" height="150"></div>
+ <div class="product-info">
+  <h3>Lychee Green Tea</h3>
+  <p>Floral lychee with a delicate green tea base.</p>
+  <div class="prices"><span>Regular <strong>S$3.60</strong></span><span>Large <strong>S$4.40</strong></span></div>
+  <div class="bottom"><span class="stock" data-stock="lychee-green-tea" data-nosnippet></span><span class="go" aria-hidden="true"><svg class="icon i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></span></div>
+ </div>
+ </a>
+ </article></div></section><section class="menu-section" id="toppings"><h2>Toppings</h2>
+<p>Mix and match any of these extras. Each topping is charged once per cup and is always available.</p>
+<div class="toppings-list"><div><img class="" src="assets/art/pearl.svg" alt="" width="150" height="150"><h3>Pearl</h3><p>Chewy tapioca</p><strong>+S$0.50</strong></div><div><img class="" src="assets/art/aloe.svg" alt="" width="150" height="150"><h3>Aloe</h3><p>Aloe vera cubes</p><strong>+S$0.30</strong></div><div><img class="" src="assets/art/jelly.svg" alt="" width="150" height="150"><h3>Jelly</h3><p>Coconut jelly</p><strong>+S$0.40</strong></div><div><img class="" src="assets/art/pudding.svg" alt="" width="150" height="150"><h3>Pudding</h3><p>Smooth custard</p><strong>+S$0.60</strong></div><div><img class="" src="assets/art/mango-pop.svg" alt="" width="150" height="150"><h3>Mango Pop</h3><p>Mango popping boba</p><strong>+S$0.70</strong></div></div></section>
+<section class="menu-section details"><h2>Make it yours</h2>
+<p>Regular is the standard size. Choose 0%, 25%, 50%, 75% or 100% sugar and normal, less or no ice at no extra charge. Drinks start at 100% sugar with normal ice and no toppings.</p>
+<p>All prices are in Singapore dollars. For the current cup count, check the drink on this device. Regular and Large share the same stock.</p></section></div></main>
+<footer><div class="wrap foot">
+    <a href="index.html" class="brand"><img class="" src="assets/art/logo.svg" alt="" width="150" height="150"><span>SP Tea Shop</span></a><small>This is a fictional shop, not intended to represent or be affiliated with any real entity.</small>
+    <a href="visit.html">Visit &amp; FAQ <svg class="icon i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
+  </div></footer>
+</body>
+</html>

@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en-SG">
+<head>
+ <meta charset="utf-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1">
+ <meta name="theme-color" content="#FFF4C9">
+ <title>Your cart · SP Tea Shop</title>
+ <meta name="description" content="Review the drinks in your cart and place a demo order.">
+ <meta property="og:title" content="SP Tea Shop · Your cart">
+ <meta property="og:description" content="Review the drinks in your cart and place a demo order.">
+ <meta property="og:image" content="assets/menu-card.jpg">
+ <meta property="og:image:alt" content="Two smiling bubble tea cups">
+ <meta name="robots" content="noindex, nofollow">
+ <link rel="icon" href="assets/art/logo.svg" type="image/svg+xml">
+ <link rel="preload" href="assets/fonts/Nunito_700Bold.ttf" as="font" type="font/ttf" crossorigin>
+ <link rel="stylesheet" href="assets/shop.css">
+ <script defer src="assets/catalog.js"></script>
+ <script defer src="assets/store.js"></script>
+ <script defer src="assets/shop.js"></script>
+ <noscript><style>@media(max-width:780px){#toggle{display:none}.bar{flex-wrap:wrap;height:auto}#nav{display:flex;position:static;width:100%;flex-direction:row;justify-content:space-between;order:5;font-size:14px;padding:0 0 7px;gap:3px}}</style></noscript>
+</head>
+<body data-page="cart">
+<a href="#main" class="skip">Skip to content</a>
+  <header>
+   <div class="wrap bar">
+    <a href="index.html" class="brand"><img class="" src="assets/art/logo.svg" alt="" width="150" height="150"><span>SP Tea Shop</span></a>
+    <nav id="nav" aria-label="Main"><a href="index.html">Home</a><a href="menu.html">Menu</a><a href="visit.html">Visit & FAQ</a><a href="orders.html">My orders</a></nav>
+    <a class="cart-link" href="cart.html" aria-current="page"><svg class="icon i-bag" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h16l1 13H3L4 8ZM8 9V6a4 4 0 0 1 8 0v3"/></svg><span class="cart-name">Cart</span><span class="counter" data-count>0</span></a>
+    <button type="button" id="toggle" aria-label="Open navigation" aria-controls="nav" aria-expanded="false"><svg class="icon i-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5h18M3 12h18M3 19h18"/></svg><svg class="icon i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5l14 14m0-14L5 19"/></svg></button>
+   </div>
+   <div class="notice">Fictional shop <b>·</b> Demo orders only</div>
+  </header>
+<noscript><p class="wrap warning">Enable JavaScript to check availability, place orders and use local storage.</p></noscript>
+<div role="alert" id="error" class="wrap warning" hidden></div>
+<main id="main" tabindex="-1"><div class="wrap page" id="screen" aria-busy="true"></div></main>
+<footer><div class="wrap foot">
+    <a href="index.html" class="brand"><img class="" src="assets/art/logo.svg" alt="" width="150" height="150"><span>SP Tea Shop</span></a><small>This is a fictional shop, not intended to represent or be affiliated with any real entity.</small>
+    <a href="visit.html">Visit &amp; FAQ <svg class="icon i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
+  </div></footer>
+</body>
+</html>

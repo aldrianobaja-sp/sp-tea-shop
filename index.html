@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en-SG">
+<head>
+ <meta charset="utf-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1">
+ <meta name="theme-color" content="#FFF4C9">
+ <title>Campus bubble tea · SP Tea Shop</title>
+ <meta name="description" content="Meet your cup. Discover milk tea, brewed tea and fruit tea at our fictional campus shop. Demo orders only.">
+ <meta property="og:title" content="SP Tea Shop · Campus bubble tea">
+ <meta property="og:description" content="Meet your cup. Discover milk tea, brewed tea and fruit tea at our fictional campus shop. Demo orders only.">
+ <meta property="og:image" content="assets/menu-card.jpg">
+ <meta property="og:image:alt" content="Two smiling bubble tea cups">
+ 
+ <link rel="icon" href="assets/art/logo.svg" type="image/svg+xml">
+ <link rel="preload" href="assets/fonts/Nunito_700Bold.ttf" as="font" type="font/ttf" crossorigin>
+ <link rel="stylesheet" href="assets/shop.css">
+ <script defer src="assets/catalog.js"></script>
+ <script defer src="assets/store.js"></script>
+ <script defer src="assets/shop.js"></script>
+ <noscript><style>@media(max-width:780px){#toggle{display:none}.bar{flex-wrap:wrap;height:auto}#nav{display:flex;position:static;width:100%;flex-direction:row;justify-content:space-between;order:5;font-size:14px;padding:0 0 7px;gap:3px}}</style></noscript>
+</head>
+<body data-page="index">
+<a href="#main" class="skip">Skip to content</a>
+  <header>
+   <div class="wrap bar">
+    <a href="index.html" class="brand"><img class="" src="assets/art/logo.svg" alt="" width="150" height="150"><span>SP Tea Shop</span></a>
+    <nav id="nav" aria-label="Main"><a href="index.html" aria-current="page">Home</a><a href="menu.html">Menu</a><a href="visit.html">Visit & FAQ</a><a href="orders.html">My orders</a></nav>
+    <a class="cart-link" href="cart.html"><svg class="icon i-bag" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h16l1 13H3L4 8ZM8 9V6a4 4 0 0 1 8 0v3"/></svg><span class="cart-name">Cart</span><span class="counter" data-count>0</span></a>
+    <button type="button" id="toggle" aria-label="Open navigation" aria-controls="nav" aria-expanded="false"><svg class="icon i-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5h18M3 12h18M3 19h18"/></svg><svg class="icon i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5l14 14m0-14L5 19"/></svg></button>
+   </div>
+   <div class="notice">Fictional shop <b>·</b> Demo orders only</div>
+  </header>
+<noscript><p class="wrap warning">Enable JavaScript to check availability, place orders and use local storage.</p></noscript>
+<div role="alert" id="error" class="wrap warning" hidden></div>
+<main id="main" tabindex="-1">
+ <section class="hero">
+  <svg class="ribbon" viewBox="0 0 1440 600" aria-hidden="true" preserveAspectRatio="none"><path d="M0 372C186 192 246 537 591 348S930 44 1119 93C1285 136 1325 49 1440 19V406C1276 401 1261 539 1040 471S715 574 581 580C317 600 161 392 0 540Z" fill="#EBD1F7"/></svg>
+  <div class="wrap hero-grid">
+   <h1><span>Meet<svg class="rays" aria-hidden="true" viewBox="0 0 76 55"><path d="M6 28 2 7M28 27 41 4M46 42 68 31" stroke="currentColor" fill="none" stroke-width="8" stroke-linecap="round"/></svg></span> <span>your cup.</span></h1>
+   <p>Fresh brews, chewy pearls and a little joy between classes.</p>
+   <img class="friends" src="assets/art/friends.png" alt="A milk tea and a taro cup jumping for joy" width="1536" height="1024" fetchpriority="high">
+   <a class="btn main-cta" href="menu.html">View menu <svg class="icon i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
+  </div><svg aria-hidden="true" preserveAspectRatio="none" viewBox="0 0 1440 60" class="wave"><path fill="currentColor" d="M0 32Q135 -14 314 23T666 30Q812 2 950 23T1199 27Q1327 1 1440 25V61H0Z"/></svg>
+ </section>
+ <section class="wrap favourites">
+  <div class="section-title"><h2>Campus favourites <svg class="sparkle" aria-hidden="true" viewBox="0 0 48 48"><path d="M23 4Q26 2 28 9L31 17 42 20Q49 22 41 26L32 30 30 40Q29 48 24 40L18 32 7 33Q1 33 6 26L13 18 10 8Q9 1 16 6L22 10Z" fill="#FFDB61" stroke="#58104F" stroke-width="3.5" stroke-linejoin="round"/></svg></h2><a class="text-link" href="menu.html">All drinks <svg class="icon i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a></div>
+  <div class="products featured"><article class="product t-milk-tea feature" data-drink="milk-tea">
+ <a class="product-link" href="drink.html?id=milk-tea">
+ <div class="product-art"><img class="" src="assets/art/milk-tea.svg" alt="" width="150" height="150"></div>
+ <div class="product-info">
+  <h3>Milk Tea</h3>
+  <p>Bold black tea with a smooth, milky finish.</p>
+  <div class="prices"><span>Regular <strong>S$3.00</strong></span><span>Large <strong>S$3.80</strong></span></div>
+  <div class="bottom"><span class="stock" data-stock="milk-tea" data-nosnippet></span><span class="go" aria-hidden="true"><svg class="icon i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></span></div>
+ </div>
+ </a>
+ </article><article class="product t-green-tea feature" data-drink="green-tea">
+ <a class="product-link" href="drink.html?id=green-tea">
+ <div class="product-art"><img class="" src="assets/art/green-tea.svg" alt="" width="150" height="150"></div>
+ <div class="product-info">
+  <h3>Green Tea</h3>
+  <p>A light, grassy brew with a clean finish.</p>
+  <div class="prices"><span>Regular <strong>S$2.50</strong></span><span>Large <strong>S$3.30</strong></span></div>
+  <div class="bottom"><span class="stock" data-stock="green-tea" data-nosnippet></span><span class="go" aria-hidden="true"><svg class="icon i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></span></div>
+ </div>
+ </a>
+ </article></div>
+ </section>
+</main>
+<footer><div class="wrap foot">
+    <a href="index.html" class="brand"><img class="" src="assets/art/logo.svg" alt="" width="150" height="150"><span>SP Tea Shop</span></a><small>This is a fictional shop, not intended to represent or be affiliated with any real entity.</small>
+    <a href="visit.html">Visit &amp; FAQ <svg class="icon i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
+  </div></footer>
+</body>
+</html>
